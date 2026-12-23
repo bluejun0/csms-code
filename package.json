@@ -2,8 +2,9 @@
   "name": "csms-code",
   "displayName": "CSMS Code",
   "description": "CSMS/Moodle 개발 지원 — DB 컬럼·언어 문자열·템플릿·AMD 모듈·SQL 테이블·전역 인텔리전스",
-  "version": "0.34.0",
+  "version": "0.34.1",
   "publisher": "bluesoft",
+  "icon": "icon.png",
   "license": "MIT",
   "repository": {
     "type": "git",
